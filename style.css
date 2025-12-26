@@ -1,0 +1,249 @@
+/* Custom cursor */
+body {
+    cursor: url('https://cdn.jsdelivr.net/gh/saadeghi/files@main/ice-cream-cursor.png'), auto;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8fafc;
+    color: #333;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+    z-index: 1000;
+}
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ff69b4;
+    letter-spacing: 1px;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.2s;
+    position: relative;
+}
+.nav-links li a:hover, .nav-links li a.active {
+    color: #ff69b4;
+}
+#cart-count {
+    background: #ff69b4;
+    color: #fff;
+    border-radius: 50%;
+    padding: 0.2em 0.6em;
+    font-size: 0.9em;
+    margin-left: 0.2em;
+}
+.hero {
+    background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+}
+.hero-content {
+    background: rgba(255,255,255,0.85);
+    padding: 2rem 3rem;
+    border-radius: 1rem;
+    text-align: center;
+}
+.hero-content h1 {
+    font-size: 2.5rem;
+    color: #ff69b4;
+    margin-bottom: 0.5rem;
+}
+.cta-btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8em 2em;
+    background: #ff69b4;
+    color: #fff;
+    border: none;
+    border-radius: 2em;
+    font-size: 1.1rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+}
+.cta-btn:hover {
+    background: #ff1493;
+    transform: scale(1.02);
+}
+.menu-section {
+    padding: 4rem 2rem 2rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.menu-section h2 {
+    text-align: center;
+    color: #ff69b4;
+    margin-bottom: 2rem;
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+}
+.ice-cream-card {
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.ice-cream-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 6px 24px rgba(255,105,180,0.15);
+}
+.ice-cream-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+.ice-cream-card h3 {
+    margin: 1rem 0 0.5rem 0;
+    color: #ff69b4;
+}
+.ice-cream-card p {
+    margin: 0.2rem 0 1rem 0;
+    font-weight: bold;
+}
+.add-cart-btn {
+    background: #ff69b4;
+    color: #fff;
+    border: none;
+    border-radius: 2em;
+    padding: 0.6em 1.5em;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 1rem;
+    transition: background 0.2s, transform 0.2s;
+}
+.add-cart-btn:hover {
+    background: #ff1493;
+    transform: scale(1.05);
+}
+.cart-section {
+    background: #fff0f6;
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 600px;
+    border-radius: 1rem;
+    box-shadow: 0 2px 12px rgba(255,105,180,0.08);
+    display: none;
+}
+.cart-section.active {
+    display: block;
+}
+#cart-items {
+    margin-bottom: 1rem;
+}
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #ffe4ec;
+}
+#cart-total {
+    font-weight: bold;
+    text-align: right;
+    color: #ff69b4;
+    font-size: 1.2rem;
+}
+footer {
+    background: #fff;
+    padding: 2rem 0 1rem 0;
+    text-align: center;
+    color: #888;
+    margin-top: 2rem;
+    border-top: 1px solid #ffe4ec;
+}
+.footer-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+.contact-info {
+    margin-bottom: 1rem;
+}
+.contact-info form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+.contact-info input, .contact-info textarea {
+    padding: 0.6em;
+    border: 1px solid #ffe4ec;
+    border-radius: 0.5em;
+    font-size: 1em;
+}
+.contact-info button {
+    background: #ff69b4;
+    color: #fff;
+    border: none;
+    border-radius: 2em;
+    padding: 0.6em 1.5em;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.contact-info button:hover {
+    background: #ff1493;
+}
+.social-links a {
+    color: #ff69b4;
+    text-decoration: none;
+    margin: 0 0.3em;
+    transition: color 0.2s;
+}
+.social-links a:hover {
+    color: #ff1493;
+}
+@media (max-width: 800px) {
+    .menu-grid {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    }
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0.5rem 1rem;
+    }
+    .nav-links {
+        gap: 1rem;
+    }
+    .hero {
+        height: 40vh;
+    }
+}
+@media (max-width: 500px) {
+    .hero-content {
+        padding: 1rem;
+    }
+    .menu-section {
+        padding: 2rem 0.5rem 1rem 0.5rem;
+    }
+    .cart-section {
+        padding: 1rem;
+    }
+} 

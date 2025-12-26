@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coolest Ice Cream in Town</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-logo">🍦 sri's melting mellows</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#cart" id="cart-link">Cart <span id="cart-count">0</span></a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>Coolest Ice Cream in Town</h1>
+            <p>Delicious flavors, made fresh every day!</p>
+            <a href="#menu" class="cta-btn">See Our Menu</a>
+        </div>
+    </header>
+    <main>
+        <section class="menu-section" id="menu">
+            <h2>Our Flavors</h2>
+            <div class="menu-grid" id="menu-grid">
+                <!-- Ice cream cards will be injected here by JS -->
+            </div>
+        </section>
+        <section class="cart-section" id="cart-section">
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <div id="cart-total"></div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="contact-info" id="contact">
+                <h3>Contact Us</h3>
+                <form id="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+                <p>Email: info@icecreamshop.com</p>
+                <p>Phone: +91 12345 67890</p>
+                <div class="social-links">
+                    <a href="#">Instagram</a> |
+                    <a href="#">Facebook</a> |
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+            <p>&copy; 2024 Coolest Ice Cream in Town</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html> 
